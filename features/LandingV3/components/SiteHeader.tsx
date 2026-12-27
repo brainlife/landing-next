@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { EXTERNAL_LINKS } from '@/lib/constants';
 import { BASE_PATH, getAssetPath } from '@/lib/basePath';
 import { NAV, LABELS } from '@/lib/landing/content';
@@ -16,9 +16,22 @@ const brainlifePages = [
 /**
  * Logo left, links right. At 840px and below the links collapse behind a menu button (CSS `.site.open`);
  * the panel closes on Escape, on a link click, and when the viewport grows past the breakpoint.
+ * The Brainlife dropdown closes on Escape, when focus leaves it, and on a click outside it
+ * (Safari does not focus a clicked <summary>, so blur alone would not close it there).
  */
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const menuRef = useRef<HTMLDetailsElement>(null);
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onPointer = (e: PointerEvent) => {
+      const menu = menuRef.current;
+      if (menu && !menu.contains(e.target as Node)) menu.open = false;
+    };
+    document.addEventListener('pointerdown', onPointer);
+    return () => document.removeEventListener('pointerdown', onPointer);
+  }, [menuOpen]);
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
@@ -39,7 +52,8 @@ export default function SiteHeader() {
       </button>
       <nav id="site-nav" className="nav" aria-label="Primary" onClick={e => { if ((e.target as HTMLElement).closest('a')) setOpen(false); }}>
         {NAV.map(n => <a key={n.label} href={n.href}>{n.label}</a>)}
-        <details className="brainlife-nav"
+        <details className="brainlife-nav" ref={menuRef}
+          onToggle={e => setMenuOpen(e.currentTarget.open)}
           onBlur={e => {
             if (!e.currentTarget.contains(e.relatedTarget)) e.currentTarget.open = false;
           }}
