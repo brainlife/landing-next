@@ -235,8 +235,26 @@
   color: var(--hero-ink);
 }
 .lv3 .brainlife-nav summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   cursor: pointer;
   padding-block: 8px;
+  list-style: none;
+}
+.lv3 .brainlife-nav summary::-webkit-details-marker {
+  display: none;
+}
+.lv3 .brainlife-nav summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.lv3 .brainlife-nav[open] summary::after {
+  transform: translateY(2px) rotate(225deg);
 }
 .lv3 .brainlife-nav summary:hover,
 .lv3 .brainlife-nav[open] summary,
@@ -1082,32 +1100,14 @@ html[data-hero='field'] .lv3 .stage.placeholder { display: none; }
     align-items: center;
     opacity: 1;
   }
-  .lv3 .brainlife-nav summary {
-    gap: 8px;
-    list-style: none;
-  }
-  .lv3 .brainlife-nav summary::-webkit-details-marker {
-    display: none;
-  }
-  .lv3 .brainlife-nav summary::after {
-    content: "";
-    width: 7px;
-    height: 7px;
-    border: solid currentColor;
-    border-width: 0 1.5px 1.5px 0;
-    transform: translateY(-2px) rotate(45deg);
-  }
-  .lv3 .brainlife-nav[open] summary::after {
-    transform: translateY(2px) rotate(225deg);
-  }
   .lv3 .brainlife-nav ul {
     position: static;
     margin: 0;
-    background: #0a1a25;
+    background: color-mix(in srgb, var(--hero-ink) 3%, var(--hero));
     border-radius: 8px;
   }
   .lv3 .brainlife-nav li a[aria-current='page'] {
-    background: #0e202c;
+    background: color-mix(in srgb, var(--hero-ink) 5%, var(--hero));
   }
   .lv3 .nav .btn {
     justify-content: center;
