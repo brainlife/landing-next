@@ -57,7 +57,7 @@ export default function GlobalUserMap() {
     const [activeTab, setActiveTab] = useState<'map' | 'directory'>('map');
     const [activeLayer, setActiveLayer] = useState<MapLayerType>('voyager');
 
-    // Fetch user locations from Brainlife API
+    // Fetch user locations from brainlife.io API
     useEffect(() => {
         let isMounted = true;
         fetch('https://brainlife.io/api/auth/profile/userlocs')
@@ -468,7 +468,7 @@ export default function GlobalUserMap() {
                     >
                         <Spinner size="lg" color="#2693D8" thickness="3px" />
                         <Text fontSize="13px" color="#94a3b8" fontFamily="'Work Sans', sans-serif">
-                            Loading 1,202+ Brainlife research hub coordinates...
+                            Loading 1,202+ brainlife.io research hub coordinates...
                         </Text>
                     </Flex>
                 )}
@@ -486,7 +486,7 @@ export default function GlobalUserMap() {
                 >
                     <Text>Showing {locations.length} verified research institutions worldwide</Text>
                     <Text fontSize="11px" color="#64748b">
-                        Live coordinates from Brainlife Auth API
+                        Live coordinates from brainlife.io Auth API
                     </Text>
                 </Flex>
             </Box>

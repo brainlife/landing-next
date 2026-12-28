@@ -63,7 +63,7 @@ const PERSONA_HERO_OPTIONS: PersonaHeroOption[] = [
         roleTitle: 'HPC & Container Scale',
         tagline: 'Turn your algorithms into global cloud apps with zero ops.',
         description:
-            'Package your C++, Python, or Rust neuroimaging algorithms into Docker or Singularity containers and let Brainlife handle multi-cluster HPC execution.',
+            'Package your C++, Python, or Rust neuroimaging algorithms into Docker or Singularity containers and let brainlife.io handle multi-cluster HPC execution.',
         highlights: [
             'Automated GitHub-to-App continuous integration & versioning',
             'Distributed Slurm multi-GPU scaling (TACC, SDSC, IU Carbonate)',
@@ -214,7 +214,7 @@ export default function UsersHeroSection() {
                         </Flex>
                     </Box>
 
-                    {/* DYNAMIC ROLE SPOTLIGHT CARD (Clean Brainlife Theme) */}
+                    {/* DYNAMIC ROLE SPOTLIGHT CARD (Clean brainlife.io Theme) */}
                     <AnimatePresence mode="wait">
                         <MotionBox
                             key={activePersona.id}

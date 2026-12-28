@@ -52,7 +52,7 @@ export default function MobileDownloadCtaSection() {
                             mt={{ base: '-16px', sm: '-22px', md: '-28px' }}
                             mb="16px"
                         >
-                            Brainlife Mobile Today
+                            brainlife.io Mobile Today
                         </Heading>
 
                         <Text
@@ -62,7 +62,7 @@ export default function MobileDownloadCtaSection() {
                             fontFamily="'Work Sans', sans-serif"
                             mb="36px"
                         >
-                            Download Brainlife Mobile today and experience frictionless monitoring of computational pipelines, datasets, and collaborative research teams.
+                            Download brainlife.io Mobile today and experience frictionless monitoring of computational pipelines, datasets, and collaborative research teams.
                         </Text>
 
                         {/* STORE BUTTONS */}
@@ -153,7 +153,7 @@ export default function MobileDownloadCtaSection() {
                                 textDecoration="underline"
                                 _hover={{ color: '#1d74ae' }}
                             >
-                                Brainlife Web Platform
+                                brainlife.io Web Platform
                             </Text>
                         </Text>
                     </Box>

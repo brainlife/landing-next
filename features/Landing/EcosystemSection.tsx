@@ -347,7 +347,7 @@ export default function EcosystemSection() {
                         mt={{ base: '-16px', sm: '-24px', md: '-32px' }}
                         mb="12px"
                     >
-                        The Brainlife Ecosystem
+                        The brainlife.io Ecosystem
                     </Heading>
                     <Text
                         fontSize={{ base: '14px', md: '17px' }}
@@ -594,7 +594,7 @@ export default function EcosystemSection() {
                                 >
                                     <img
                                         src={logoSrc}
-                                        alt="Brainlife Sun"
+                                        alt="brainlife.io Sun"
                                         style={{
                                             width: '46px',
                                             height: '46px',
@@ -655,7 +655,7 @@ export default function EcosystemSection() {
                             boxShadow="0 0 24px rgba(56, 189, 248, 0.2)"
                             position="relative"
                         >
-                            <img src={logoSrc} alt="Brainlife Sun" style={{ width: '38px', height: '38px' }} />
+                            <img src={logoSrc} alt="brainlife.io Sun" style={{ width: '38px', height: '38px' }} />
                         </Flex>
                     </Flex>
 

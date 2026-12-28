@@ -1,5 +1,5 @@
 /**
- * External service URLs and ecosystem links for Brainlife.
+ * External service URLs and ecosystem links for brainlife.io.
  * Centralized here to avoid duplicated hardcoded URLs across Navbar, Footer, and features.
  */
 export const EXTERNAL_LINKS = {

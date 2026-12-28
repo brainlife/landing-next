@@ -19,7 +19,7 @@ const STEPS = [
         number: '01',
         title: 'Sign In & Authenticate',
         description:
-            'Log in with your existing Brainlife, Google, GitHub, or institutional InCommon / OrcID credentials.',
+            'Log in with your existing brainlife.io, Google, GitHub, or institutional InCommon / OrcID credentials.',
         icon: <UserPlus size={24} color="#2693D8" />,
     },
     {

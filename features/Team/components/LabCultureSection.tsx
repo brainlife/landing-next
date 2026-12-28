@@ -22,7 +22,7 @@ const CULTURE_PHOTOS = [
     {
         id: 'culture-1',
         src: getAssetPath('/assets/Culture/labculture1.jpg'),
-        alt: 'Brainlife team and lab members gathering outside the research facility',
+        alt: 'brainlife.io team and lab members gathering outside the research facility',
     },
     {
         id: 'culture-2',

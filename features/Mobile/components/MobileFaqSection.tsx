@@ -22,9 +22,9 @@ interface FaqItem {
 
 const FAQS: FaqItem[] = [
     {
-        question: 'Is the Brainlife Mobile app free?',
+        question: 'Is the brainlife.io Mobile app free?',
         answer:
-            'Yes! Brainlife Mobile is 100% free to download and use for all registered researchers, students, and academic labs worldwide with no hidden subscriptions.',
+            'Yes! brainlife.io Mobile is 100% free to download and use for all registered researchers, students, and academic labs worldwide with no hidden subscriptions.',
     },
     {
         question: 'Can I launch or retry neuroimaging processes from the app?',
@@ -34,12 +34,12 @@ const FAQS: FaqItem[] = [
     {
         question: 'How is my research and clinical data secured?',
         answer:
-            'Brainlife Mobile uses the exact same enterprise-grade security protocols as our cloud platform, including encrypted OAuth2 authentication, TLS 1.3 in-transit encryption, and role-based access controls compliant with NIH and NSF security standards.',
+            'brainlife.io Mobile uses the exact same enterprise-grade security protocols as our cloud platform, including encrypted OAuth2 authentication, TLS 1.3 in-transit encryption, and role-based access controls compliant with NIH and NSF security standards.',
     },
     {
         question: 'Which mobile platforms and operating systems are supported?',
         answer:
-            'Brainlife Mobile is natively built for both iOS (iPhone & iPad, iOS 15.0+) and Android (Android 10.0+).',
+            'brainlife.io Mobile is natively built for both iOS (iPhone & iPad, iOS 15.0+) and Android (Android 10.0+).',
     },
     {
         question: 'Will I receive push notifications when my compute jobs finish?',
@@ -97,7 +97,7 @@ export default function MobileFaqSection() {
                         lineHeight="1.7"
                         fontFamily="'Work Sans', sans-serif"
                     >
-                        Everything you need to know about using Brainlife on your mobile devices.
+                        Everything you need to know about using brainlife.io on your mobile devices.
                     </Text>
                 </Box>
 

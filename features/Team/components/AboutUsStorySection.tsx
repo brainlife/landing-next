@@ -45,7 +45,7 @@ const STAT_ITEMS: StatItem[] = [
                 tag: 'DIRECTOR',
             },
             {
-                title: 'The Brainlife Emblem',
+                title: 'The brainlife.io Emblem',
                 subtitle: '3D Brain-Tree of Open Neuroscience',
                 image: '/img/team/brainlife-tree-sculpture.jpg',
                 tag: 'EMBLEM',
@@ -454,7 +454,7 @@ export default function AboutUsStorySection() {
                             lineHeight="1.75"
                             fontFamily="'Work Sans', sans-serif"
                         >
-                            Brainlife is your full-stack cloud computing partner — your technical infrastructure, data orchestrator, and open-science ecosystem. We challenge computational silos by transforming complex neuroimaging pipelines into seamless, reproducible workflows.
+                            brainlife.io is your full-stack cloud computing partner — your technical infrastructure, data orchestrator, and open-science ecosystem. We challenge computational silos by transforming complex neuroimaging pipelines into seamless, reproducible workflows.
                         </Text>
 
                         <Text
@@ -508,7 +508,7 @@ export default function AboutUsStorySection() {
                         >
                             <Image
                                 src={getAssetPath('/assets/Culture/labculture5.jpg')}
-                                alt="Brainlife team social dinner and gathering"
+                                alt="brainlife.io team social dinner and gathering"
                                 w="100%"
                                 h="100%"
                                 objectFit="cover"
@@ -532,14 +532,14 @@ export default function AboutUsStorySection() {
                         >
                             <Image
                                 src={getAssetPath('/assets/Culture/labculture6.jpg')}
-                                alt="Brainlife engineering team at TACC supercomputing cluster"
+                                alt="brainlife.io engineering team at TACC supercomputing cluster"
                                 w="100%"
                                 h="100%"
                                 objectFit="cover"
                             />
                         </MotionBox>
 
-                        {/* PHOTO 3 (Bottom Right - Brainlife.io / BRIDGE Conference Booth) */}
+                        {/* PHOTO 3 (Bottom Right - brainlife.io / BRIDGE Conference Booth) */}
                         <MotionBox
                             position="absolute"
                             bottom="0"
@@ -556,7 +556,7 @@ export default function AboutUsStorySection() {
                         >
                             <Image
                                 src={getAssetPath('/assets/Culture/labculture7.jpg')}
-                                alt="Brainlife team at the scientific conference booth"
+                                alt="brainlife.io team at the scientific conference booth"
                                 w="100%"
                                 h="100%"
                                 objectFit="cover"

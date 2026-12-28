@@ -130,7 +130,7 @@ export default function TeamPage() {
                 >
                     <Image
                         src={getAssetPath('/img/team/all.jpg')}
-                        alt="Brainlife Team Background"
+                        alt="brainlife.io Team Background"
                         w="100%"
                         h="100%"
                         objectFit="cover"

@@ -88,7 +88,7 @@ export default function MobileNotificationSection() {
                                 lineHeight="1.7"
                                 fontFamily="'Work Sans', sans-serif"
                             >
-                                Never wonder if your 12-hour compute run finished. Brainlife Mobile sends real-time push alerts straight to your device so you can inspect outputs and keep research moving.
+                                Never wonder if your 12-hour compute run finished. brainlife.io Mobile sends real-time push alerts straight to your device so you can inspect outputs and keep research moving.
                             </Text>
                         </Box>
 
@@ -172,7 +172,7 @@ export default function MobileNotificationSection() {
                         >
                             <Image
                                 src={getAssetPath('/img/brainlifemobile/notification_researcher.png')}
-                                alt="Brainlife Mobile Real-Time Notifications in Lab"
+                                alt="brainlife.io Mobile Real-Time Notifications in Lab"
                                 w="100%"
                                 h="100%"
                                 maxH={{ base: '420px', sm: '480px', md: '520px', lg: '540px' }}

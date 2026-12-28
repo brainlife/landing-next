@@ -22,7 +22,7 @@ const siteUrl =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Brainlife.io Open, Cloud-based Neuroimaging Analysis Platform",
+  title: "brainlife.io Open, Cloud-based Neuroimaging Analysis Platform",
   description: "A free and open-source cloud platform for secure, reproducible neuroimaging research and high-performance computing.",
   icons: {
     icon: [
@@ -38,21 +38,21 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    siteName: 'Brainlife.io',
-    title: 'Brainlife.io',
+    siteName: 'brainlife.io',
+    title: 'brainlife.io',
     description: 'A free and open-source cloud computing platform for reproducible neuroscience.',
     images: [
       {
         url: getAssetPath('/og-image.png'),
         width: 1200,
         height: 630,
-        alt: 'Brainlife.io',
+        alt: 'brainlife.io',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Brainlife.io',
+    title: 'brainlife.io',
     description: 'A free and open-source cloud computing platform for reproducible neuroscience.',
     images: [getAssetPath('/og-image.png')],
   },

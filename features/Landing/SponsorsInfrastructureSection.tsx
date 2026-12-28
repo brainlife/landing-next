@@ -42,7 +42,7 @@ const INFRASTRUCTURE_CARDS: InfrastructureCard[] = [
         category: 'HIGH PERFORMANCE COMPUTING',
         title: 'Supercomputing Resources',
         description:
-            'Brainlife provides millions of free computing hours supported by NSF and donated cycles to researchers and students on HPC Slurm clusters.',
+            'brainlife.io provides millions of free computing hours supported by NSF and donated cycles to researchers and students on HPC Slurm clusters.',
         image: '/img/features/stampede2.jpg',
         icon: <Cpu size={16} color="#5cc5d8" />,
         tag: 'NSF & TACC Supercomputing',
@@ -55,7 +55,7 @@ const INFRASTRUCTURE_CARDS: InfrastructureCard[] = [
         category: 'DATA STORAGE & HOSTING',
         title: 'Cloud Storage',
         description:
-            'Brainlife provides secure cloud storage of raw neuroimaging data as well as data derivatives supported by the AWS Open Data Program.',
+            'brainlife.io provides secure cloud storage of raw neuroimaging data as well as data derivatives supported by the AWS Open Data Program.',
         image: '/img/features/2x_aws.png',
         icon: <Cloud size={16} color="#5cc5d8" />,
         tag: 'AWS Open Data Program',
@@ -68,7 +68,7 @@ const INFRASTRUCTURE_CARDS: InfrastructureCard[] = [
         category: 'GLOBAL COMMUNITY',
         title: 'Global Collaboration',
         description:
-            'Collaborate and analyze your data with researchers from around the world. Over 2,000 users across 30+ countries have benefited from Brainlife.',
+            'Collaborate and analyze your data with researchers from around the world. Over 2,000 users across 30+ countries have benefited from brainlife.io.',
         image: '/img/features/collaborate.png',
         icon: <Share2 size={16} color="#5cc5d8" />,
         tag: '2,000+ Researchers Worldwide',
@@ -107,7 +107,7 @@ const INFRASTRUCTURE_CARDS: InfrastructureCard[] = [
         category: 'GRANT-BACKED SCIENCE',
         title: 'Publicly Funded Mission',
         description:
-            'Brainlife is publicly funded by the NSF, DoD, Kavli Foundation, and NIH awards to serve the global scientific community with 100% free access.',
+            'brainlife.io is publicly funded by the NSF, DoD, Kavli Foundation, and NIH awards to serve the global scientific community with 100% free access.',
         image: '/img/features/dataanalyse.png',
         icon: <Award size={16} color="#5cc5d8" />,
         tag: 'NSF • NIH • DoD • Kavli Awards',
@@ -358,9 +358,9 @@ export default function SponsorsInfrastructureSection() {
                         fontFamily="'Work Sans', sans-serif"
                         mb="20px"
                     >
-                        Brainlife is publicly funded by the <strong>NSF, DoD, Kavli Foundation, and NIH awards</strong>.
+                        brainlife.io is publicly funded by the <strong>NSF, DoD, Kavli Foundation, and NIH awards</strong>.
                         The public-funding model allows us to collaborate with other publicly funded projects and support
-                        unique supercomputing resources at no cost. Brainlife’s mission is to serve the neuroscience
+                        unique supercomputing resources at no cost. brainlife.io’s mission is to serve the neuroscience
                         community, support scientific reproducibility, and accelerate discovery.
                     </Text>
 

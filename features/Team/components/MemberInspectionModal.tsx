@@ -114,7 +114,7 @@ export default function MemberInspectionModal({
                             >
                                 <Image
                                     src={getAssetPath('/logo.svg')}
-                                    alt="Brainlife emblem"
+                                    alt="brainlife.io emblem"
                                     w="16px"
                                     h="16px"
                                     objectFit="contain"

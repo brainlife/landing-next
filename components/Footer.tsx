@@ -49,13 +49,13 @@ const FOOTER_COLUMNS = [
             { label: 'Public Datasets', href: EXTERNAL_LINKS.DATASETS, isExternal: true },
             { label: 'Projects Portal', href: EXTERNAL_LINKS.PORTAL, isExternal: true },
             { label: 'ezBIDS Tool', href: EXTERNAL_LINKS.EZBIDS, isExternal: true },
-            { label: 'Brainlife Mobile', href: '/mobile', isExternal: false },
+            { label: 'brainlife.io Mobile', href: '/mobile', isExternal: false },
         ],
     },
     {
         title: 'Community',
         links: [
-            { label: 'About Brainlife', href: '/about', isExternal: false },
+            { label: 'About brainlife.io', href: '/about', isExternal: false },
             { label: 'Team & Alumni', href: '/about', isExternal: false },
             { label: 'Users & Impact', href: '/users', isExternal: false },
             { label: 'Publications', href: EXTERNAL_LINKS.PUBLICATIONS, isExternal: true },
@@ -196,7 +196,7 @@ export default function Footer() {
                             <Link
                                 href="https://github.com/brainlife"
                                 isExternal
-                                aria-label="Brainlife GitHub"
+                                aria-label="brainlife.io GitHub"
                                 p="8px"
                                 borderRadius="8px"
                                 bg="rgba(255, 255, 255, 0.05)"
@@ -215,7 +215,7 @@ export default function Footer() {
                             <Link
                                 href="https://twitter.com/BrainLifeio"
                                 isExternal
-                                aria-label="Brainlife on Twitter"
+                                aria-label="brainlife.io on Twitter"
                                 p="8px"
                                 borderRadius="8px"
                                 bg="rgba(255, 255, 255, 0.05)"
@@ -234,7 +234,7 @@ export default function Footer() {
                             <Link
                                 href="https://brainlife.slack.com"
                                 isExternal
-                                aria-label="Brainlife Slack"
+                                aria-label="brainlife.io Slack"
                                 p="8px"
                                 borderRadius="8px"
                                 bg="rgba(255, 255, 255, 0.05)"

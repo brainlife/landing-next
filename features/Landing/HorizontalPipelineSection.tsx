@@ -140,7 +140,7 @@ const pipelineSteps = [
 // Content rendered inside the 3D Smartphone Display (For Steps 4, 5, & 6)
 function PhoneScreenStageContent({ stageIndex }: { stageIndex: number }) {
     if (stageIndex === 3) {
-        // Step 04: Mobile App Screen (1st Image: Brainlife Mobile iOS Homepage)
+        // Step 04: Mobile App Screen (1st Image: brainlife.io Mobile iOS Homepage)
         return (
             <Box
                 w="100%"
@@ -154,7 +154,7 @@ function PhoneScreenStageContent({ stageIndex }: { stageIndex: number }) {
             >
                 <Image
                     src={iosHomepageImgSrc}
-                    alt="Brainlife Mobile iOS Homepage"
+                    alt="brainlife.io Mobile iOS Homepage"
                     w="100%"
                     h="100%"
                     objectFit="contain"
@@ -189,7 +189,7 @@ function PhoneScreenStageContent({ stageIndex }: { stageIndex: number }) {
         );
     }
 
-    // Step 06: Mobile ➔ Desktop Sync (3rd Image: Brainlife 3D Detail View)
+    // Step 06: Mobile ➔ Desktop Sync (3rd Image: brainlife.io 3D Detail View)
     return (
         <Box
             w="100%"
@@ -203,7 +203,7 @@ function PhoneScreenStageContent({ stageIndex }: { stageIndex: number }) {
         >
             <Image
                 src={phoneDetailImgSrc}
-                alt="Brainlife 3D Detail View"
+                alt="brainlife.io 3D Detail View"
                 w="100%"
                 h="100%"
                 objectFit="contain"

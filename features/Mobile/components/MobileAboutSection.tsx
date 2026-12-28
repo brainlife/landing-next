@@ -29,11 +29,11 @@ export default function MobileAboutSection() {
             >
                 {/* SECTION HEADER */}
                 <Box textAlign="center" mb={{ base: '48px', md: '72px' }} position="relative">
-                    {/* Brainlife Logo Icon */}
+                    {/* brainlife.io Logo Icon */}
                     <Flex justify="center" align="center" mb="14px">
                         <Image
                             src={getAssetPath('/logo.svg')}
-                            alt="Brainlife Emblem"
+                            alt="brainlife.io Emblem"
                             w={{ base: '52px', sm: '60px', md: '68px' }}
                             h={{ base: '52px', sm: '60px', md: '68px' }}
                             objectFit="contain"
@@ -68,7 +68,7 @@ export default function MobileAboutSection() {
                             mt={{ base: '-16px', sm: '-22px', md: '-28px' }}
                             mb="10px"
                         >
-                            Brainlife Mobile?
+                            brainlife.io Mobile?
                         </Heading>
                         <Text
                             fontSize={{ base: '14.5px', sm: '16px' }}
@@ -105,7 +105,7 @@ export default function MobileAboutSection() {
                         >
                             <Image
                                 src={getAssetPath('/img/about/about-2.jpg')}
-                                alt="Researchers collaborating on Brainlife workflows"
+                                alt="Researchers collaborating on brainlife.io workflows"
                                 w="100%"
                                 h="100%"
                                 objectFit="cover"
@@ -130,7 +130,7 @@ export default function MobileAboutSection() {
                             lineHeight="1.8"
                             fontFamily="'Work Sans', sans-serif"
                         >
-                            Brainlife Mobile was created to solve a simple yet transformative problem — untethering researchers from their desks without losing connection to their science. We make it effortless for you to track multi-cluster HPC executions in real time, receive instant push notifications the second an app finishes, inspect BIDS dataset hierarchies, and review results shared by international colleagues. Wherever your research takes you, Brainlife Mobile ensures your entire lab is always within reach.
+                            brainlife.io Mobile was created to solve a simple yet transformative problem — untethering researchers from their desks without losing connection to their science. We make it effortless for you to track multi-cluster HPC executions in real time, receive instant push notifications the second an app finishes, inspect BIDS dataset hierarchies, and review results shared by international colleagues. Wherever your research takes you, brainlife.io Mobile ensures your entire lab is always within reach.
                         </Text>
                     </Flex>
                 </Grid>

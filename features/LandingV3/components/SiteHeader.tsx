@@ -16,7 +16,7 @@ const brainlifePages = [
 /**
  * Logo left, links right. At 840px and below the links collapse behind a menu button (CSS `.site.open`);
  * the panel closes on Escape, on a link click, and when the viewport grows past the breakpoint.
- * The Brainlife dropdown closes on Escape, when focus leaves it, and on a click outside it
+ * The brainlife.io dropdown closes on Escape, when focus leaves it, and on a click outside it
  * (Safari does not focus a clicked <summary>, so blur alone would not close it there).
  */
 export default function SiteHeader() {
@@ -63,7 +63,7 @@ export default function SiteHeader() {
             e.currentTarget.open = false;
             e.currentTarget.querySelector('summary')?.focus();
           }}>
-          <summary>Brainlife</summary>
+          <summary>brainlife.io</summary>
           <ul>
             {brainlifePages.map(({ label, href }) => (
               <li key={label}>
