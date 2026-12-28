@@ -3,58 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>403 - Forbidden | brainlife.io</title>
+  <title>403 - Forbidden · brainlife.io</title>
   <meta name="robots" content="noindex">
-  <!-- Self-contained, styled to match the 404 page (app/not-found.tsx). nginx serves this at
-       arbitrary URLs, so it must not depend on relative paths or the Next bundle.
+  <!-- Self-contained, styled to match the 404 page (app/not-found.tsx) and the landing page
+       tokens (features/LandingV3/landing-v3.css). nginx serves this at arbitrary URLs, so it must
+       not depend on relative paths or the Next bundle.
        No <link rel="icon">: files in public/ aren't base-path prefixed (scripts/verify-assets.mjs
        fails the GitHub Pages build on it), and browsers fall back to /favicon.ico on their own. -->
   <style>
+    :root {
+      --hero: #07131c; --hero-ink: #eef3f6; --hero-muted: #a9bac6; --hero-line: rgba(238, 243, 246, 0.16);
+      --accent: #3b9fd0; --accent-ink: #0b1a24;
+      --blue: #005981; --red: #a9262c; --orange: #e57536; --yellow: #f9c926;
+    }
     * { box-sizing: border-box; }
     body {
-      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
-      padding: 24px; text-align: center; color: #fff; background: #080e1c; overflow: hidden;
-      font-family: "Work Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+      background: var(--hero); color: var(--hero-ink);
+      font: 17px/1.6 "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
     }
-    body::before {
-      content: ""; position: fixed; top: -150px; left: 50%; transform: translateX(-50%);
-      width: 900px; height: 600px; pointer-events: none;
-      background: radial-gradient(ellipse at center, rgba(38,147,216,.15) 0%, rgba(92,197,216,.05) 40%, transparent 70%);
+    header { padding: 18px max(16px, min(4vw, 40px)); border-bottom: 1px solid var(--hero-line); }
+    .brand { color: var(--hero-ink); font-size: 1.3rem; font-weight: 600; letter-spacing: -0.02em; text-decoration: none; }
+    .brand span { color: var(--hero-muted); font-weight: 500; }
+    main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 60px 24px 80px; text-align: center; }
+    .copy { max-width: 580px; }
+    .ey {
+      color: var(--accent); font: 500 0.7rem/1.4 "Geist Mono", ui-monospace, Menlo, monospace;
+      letter-spacing: 0.18em; text-transform: uppercase;
     }
-    body::after {
-      content: ""; position: fixed; bottom: 10%; right: -100px; width: 600px; height: 600px; pointer-events: none;
-      background: radial-gradient(circle, rgba(139,92,246,.08) 0%, transparent 70%);
-    }
-    main { position: relative; z-index: 1; max-width: 680px; }
-    h1 {
-      margin: 0 0 16px; font-size: clamp(90px, 22vw, 170px); font-weight: 900; line-height: 1; letter-spacing: -.04em;
-      background: linear-gradient(to bottom, #fff 30%, #5cc5d8 75%, #2693d8 100%);
-      -webkit-background-clip: text; background-clip: text; color: transparent;
-    }
-    h2 { margin: 0 0 16px; font-size: clamp(26px, 5vw, 38px); font-weight: 800; letter-spacing: -.02em; }
-    p { margin: 0 0 40px; font-size: clamp(15px, 2vw, 17px); line-height: 1.65; color: rgba(255,255,255,.72); }
-    .actions { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+    h1 { margin: 14px 0 0; font-size: clamp(2.4rem, 5vw, 4rem); font-weight: 600; letter-spacing: -0.025em; line-height: 1.1; }
+    p { margin: 14px auto 0; max-width: 480px; color: var(--hero-muted); font-size: clamp(1rem, 1.8vw, 1.15rem); line-height: 1.5; }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
     .btn {
-      display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 8px;
-      font-size: 14px; font-weight: 700; letter-spacing: .04em; color: #fff; text-decoration: none;
-      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.2);
-      transition: all .2s cubic-bezier(.16,1,.3,1);
+      display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 6px;
+      border: 1px solid var(--hero-line); color: var(--hero-ink); font-size: 0.93rem; font-weight: 600; text-decoration: none;
     }
-    .btn:hover { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.4); transform: translateY(-2px); }
-    .btn.primary { background: #2693d8; border-color: #2693d8; padding: 0 28px; }
-    .btn.primary:hover { background: #1c7bb9; box-shadow: 0 0 25px rgba(38,147,216,.55); }
+    .btn:hover { border-color: var(--accent); }
+    .btn.p { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+    .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .stripe { height: 6px; background: linear-gradient(90deg, var(--blue) 0 25%, var(--red) 25% 50%, var(--orange) 50% 75%, var(--yellow) 75% 100%); }
   </style>
 </head>
 <body>
+  <header><a class="brand" href="/about">brainlife<span>.io</span></a></header>
   <main>
-    <h1>403</h1>
-    <h2>Access Restricted</h2>
-    <p>You don't have permission to view this resource. If you think this is a mistake, try signing in or head back to the homepage.</p>
-    <div class="actions">
-      <a class="btn primary" href="/">&larr;&nbsp; Return to Home</a>
-      <a class="btn" href="https://connects.brainlife.io/dashboard" target="_blank" rel="noopener noreferrer">Launch Portal &nearr;</a>
-      <a class="btn" href="https://brainlife.github.io/docs-next/" target="_blank" rel="noopener noreferrer">Documentation</a>
+    <div class="copy">
+      <div class="ey">403 error</div>
+      <h1>Access restricted</h1>
+      <p>You don't have permission to view this page. If you think this is a mistake, try signing in, or head back to the homepage.</p>
+      <div class="cta">
+        <a class="btn p" href="/about">Back to home</a>
+        <a class="btn" href="https://connects.brainlife.io/dashboard">Sign in</a>
+        <a class="btn" href="https://brainlife.github.io/docs-next/">Documentation</a>
+      </div>
     </div>
   </main>
+  <div class="stripe"></div>
 </body>
 </html>
