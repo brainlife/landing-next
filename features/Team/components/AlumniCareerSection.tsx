@@ -112,7 +112,7 @@ export default function AlumniCareerSection({ onSelectMember }: AlumniCareerSect
                     Alumni Destinations
                 </Heading>
                 <Text fontSize="14px" color="#cbd5e1" mt="4px">
-                    Brainlife alumni carry open-science methodologies and high-performance computing skills to top institutions worldwide.
+                    brainlife.io alumni carry open-science methodologies and high-performance computing skills to top institutions worldwide.
                 </Text>
             </Box>
 

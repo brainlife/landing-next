@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { Box, Flex, Button } from '@chakra-ui/react';
 import { RotateCcw } from 'lucide-react';
 
-// 4-Tier Brainlife Research & Computing Stack
+// 4-Tier brainlife.io Research & Computing Stack
 // Lift distances are calculated so when assembled at base, all 4 isometric trays
 // nest into a single tight 3D solid box with zero gaps.
 interface TierConfig {
@@ -229,7 +229,7 @@ export default function ExplodedAxonometricStage() {
                         overflow: 'visible',
                     }}
                     role="img"
-                    aria-label="Brainlife 4-Tier Interactive Research and Computing Stack"
+                    aria-label="brainlife.io 4-Tier Interactive Research and Computing Stack"
                 >
                     <defs>
                         {/* Ambient back-glow filter */}

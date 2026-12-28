@@ -234,7 +234,7 @@ export default function MobileHeroSection() {
                         >
                             <Image
                                 src={getAssetPath('/img/brainlifemobile/hero_phone.png')}
-                                alt="Brainlife Mobile App on iPhone mockup"
+                                alt="brainlife.io Mobile App on iPhone mockup"
                                 w="100%"
                                 h="auto"
                                 objectFit="contain"
@@ -244,7 +244,7 @@ export default function MobileHeroSection() {
                     </Flex>
                 </Grid>
 
-                {/* 4 FEATURE METRIC TILES (Solid Brainlife Theme) */}
+                {/* 4 FEATURE METRIC TILES (Solid brainlife.io Theme) */}
                 <Grid
                     templateColumns={{
                         base: '1fr',

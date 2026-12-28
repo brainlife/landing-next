@@ -243,7 +243,7 @@ const SkaiHummingbird = ({ size = '44px', color = 'white' }: { size?: string | n
 
 /**
  * High-fidelity preview mockup for the SKAI AI Copilot Card
- * Matches the official Brainlife SKAI navigation sidebar and conversational interface
+ * Matches the official brainlife.io SKAI navigation sidebar and conversational interface
  */
 function SkaiCardMockup() {
     return (

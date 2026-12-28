@@ -4,11 +4,11 @@ import type { Metadata } from 'next';
 import { getAssetPath } from '@/lib/basePath';
 
 export const metadata: Metadata = {
-    title: 'Brainlife Mobile',
+    title: 'brainlife.io Mobile',
     description:
         'Access your neuroimaging data, monitor supercomputing pipelines in real-time, and stay connected with your lab from iOS and Android devices.',
     openGraph: {
-        title: 'Brainlife Mobile',
+        title: 'brainlife.io Mobile',
         description:
             'Access your neuroimaging data, monitor supercomputing pipelines in real-time, and stay connected with your lab from iOS and Android devices.',
         images: [getAssetPath('/og-image.png')],

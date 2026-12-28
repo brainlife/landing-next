@@ -4,13 +4,13 @@ import type { Metadata } from 'next';
 import { getAssetPath } from '@/lib/basePath';
 
 export const metadata: Metadata = {
-    title: 'Users & Community | Brainlife.io',
+    title: 'Users & Community | brainlife.io',
     description:
-        'Brainlife is developed for you, by people like you. Empowering students, computer scientists, and data scientists with cloud-based neuroimaging.',
+        'brainlife.io is developed for you, by people like you. Empowering students, computer scientists, and data scientists with cloud-based neuroimaging.',
     openGraph: {
-        title: 'Users & Community | Brainlife.io',
+        title: 'Users & Community | brainlife.io',
         description:
-            'Brainlife is developed for you, by people like you. Empowering students, computer scientists, and data scientists with cloud-based neuroimaging.',
+            'brainlife.io is developed for you, by people like you. Empowering students, computer scientists, and data scientists with cloud-based neuroimaging.',
         images: [getAssetPath('/og-image.png')],
     },
 };

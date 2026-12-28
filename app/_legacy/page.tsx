@@ -3,7 +3,7 @@ import ChakraProvider from '@/components/ChakraProvider';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Brainlife.io (previous landing page)',
+    title: 'brainlife.io (previous landing page)',
     robots: { index: false },
 };
 

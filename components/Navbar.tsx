@@ -107,7 +107,7 @@ export default function Navbar() {
                     >
                         <Image
                             src={logoSrc}
-                            alt="Brainlife"
+                            alt="brainlife.io"
                             w={{ base: '28px', md: '34px' }}
                             h={{ base: '28px', md: '34px' }}
                             objectFit="contain"
@@ -231,7 +231,7 @@ export default function Navbar() {
                     <DrawerCloseButton color="white" mt="8px" />
                     <DrawerHeader borderBottomWidth="1px" borderColor="rgba(255, 255, 255, 0.08)" pt="24px">
                         <Flex alignItems="center" gap="10px">
-                            <Image src={logoSrc} alt="Brainlife" w="28px" h="28px" />
+                            <Image src={logoSrc} alt="brainlife.io" w="28px" h="28px" />
                             <Text fontWeight={800} fontSize="20px" color="#2693D8" fontFamily="'Work Sans', sans-serif">
                                 brainlife
                             </Text>

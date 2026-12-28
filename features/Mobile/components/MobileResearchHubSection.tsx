@@ -114,7 +114,7 @@ export default function MobileResearchHubSection() {
                         >
                             <Image
                                 src={getAssetPath('/img/brainlifemobile/homepage_phones.png')}
-                                alt="Brainlife Mobile Research Hub Multi-Screen Interface"
+                                alt="brainlife.io Mobile Research Hub Multi-Screen Interface"
                                 w="100%"
                                 h="auto"
                                 objectFit="contain"

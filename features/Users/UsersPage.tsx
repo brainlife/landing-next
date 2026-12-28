@@ -111,7 +111,7 @@ export default function UsersPage() {
                             fontFamily="'Work Sans', sans-serif"
                             mb="24px"
                         >
-                            Join thousands of researchers using Brainlife for reproducible high-performance neuroimaging.
+                            Join thousands of researchers using brainlife.io for reproducible high-performance neuroimaging.
                             Sign in with your academic credentials or explore public datasets right away.
                         </Text>
                         <Flex justify="center" gap="14px" wrap="wrap">
@@ -151,7 +151,7 @@ export default function UsersPage() {
                                     borderColor: 'white',
                                 }}
                             >
-                                Learn More About Brainlife
+                                Learn More About brainlife.io
                             </Button>
                         </Flex>
                     </Box>

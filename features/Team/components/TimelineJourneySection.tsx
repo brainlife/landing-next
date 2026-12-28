@@ -32,7 +32,7 @@ const TIMELINE_SLIDES: TimelineSlide[] = [
         tag: 'GENESIS · NIH BRAIN AWARD',
         title: 'Indiana University & NIH BRAIN Support',
         description:
-            'Founded at Indiana University by Dr. Franco Pestilli with initial NIH BRAIN Initiative grant support. Brainlife set out to solve computational reproducibility by bridging supercomputing clusters with open web workflows.',
+            'Founded at Indiana University by Dr. Franco Pestilli with initial NIH BRAIN Initiative grant support. brainlife.io set out to solve computational reproducibility by bridging supercomputing clusters with open web workflows.',
         image: '/img/locations/indiana-university.jpg',
     },
     {
@@ -126,7 +126,7 @@ export default function TimelineJourneySection() {
                     <HStack spacing="12px" align="center" mb="6px">
                         <Image
                             src={getAssetPath('/logo.svg')}
-                            alt="Brainlife Logo"
+                            alt="brainlife.io Logo"
                             w={{ base: '38px', md: '44px' }}
                             h={{ base: '38px', md: '44px' }}
                             objectFit="contain"

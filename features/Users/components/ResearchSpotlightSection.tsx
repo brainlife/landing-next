@@ -57,11 +57,11 @@ export default function ResearchSpotlightSection() {
                     Spotlight
                 </Heading>
                 <Text fontSize="15px" color="#94a3b8" lineHeight="1.65" maxW="700px" mx="auto">
-                    From raw scans to conference breakthroughs — see how researchers use ezBIDS and Brainlife.io to process multi-session diffusion MRI datasets and deliver reproducible discoveries.
+                    From raw scans to conference breakthroughs — see how researchers use ezBIDS and brainlife.io to process multi-session diffusion MRI datasets and deliver reproducible discoveries.
                 </Text>
             </Box>
 
-            {/* Spotlight Showcase Card - Clean Brainlife Theme */}
+            {/* Spotlight Showcase Card - Clean brainlife.io Theme */}
             <Box
                 borderRadius="16px"
                 bg="#162032"
@@ -87,7 +87,7 @@ export default function ResearchSpotlightSection() {
                         >
                             <Image
                                 src={getAssetPath('/img/users/poster-blaire-porter.jpg')}
-                                alt="Dr. Blaire Porter presenting her ezBIDS & Brainlife.io powered research poster"
+                                alt="Dr. Blaire Porter presenting her ezBIDS & brainlife.io powered research poster"
                                 w="100%"
                                 h="100%"
                                 objectFit="cover"
@@ -167,7 +167,7 @@ export default function ResearchSpotlightSection() {
                             </Text>{' '}
                             for zero-friction scanner curation and{' '}
                             <Text as="span" color="#2693D8" fontWeight={700}>
-                                Brainlife.io
+                                brainlife.io
                             </Text>{' '}
                             for cloud-based DWI tractography, the team executed complex preprocessing pipelines with guaranteed reproducibility.
                         </Text>
@@ -188,7 +188,7 @@ export default function ResearchSpotlightSection() {
                                 textTransform="uppercase"
                                 mb="10px"
                             >
-                                Methodology Enabled by Brainlife Ecosystem
+                                Methodology Enabled by brainlife.io Ecosystem
                             </Text>
                             <Stack spacing="9px">
                                 <Flex alignItems="flex-start" gap="8px">
@@ -218,7 +218,7 @@ export default function ResearchSpotlightSection() {
                                 ezBIDS Standardized
                             </Badge>
                             <Badge bg="rgba(38, 147, 216, 0.12)" color="#2693D8" border="1px solid rgba(38, 147, 216, 0.3)" fontSize="11px" px="10px" py="4px" borderRadius="6px">
-                                Brainlife.io Cloud Storage
+                                brainlife.io Cloud Storage
                             </Badge>
                             <Badge bg="rgba(255, 255, 255, 0.06)" color="#cbd5e1" border="1px solid rgba(255, 255, 255, 0.1)" fontSize="11px" px="10px" py="4px" borderRadius="6px">
                                 Tract-Level Diffusion MRI
